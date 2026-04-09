@@ -1,0 +1,257 @@
+13:54:42.658 [main] INFO  com.web.WebApplication - Starting WebApplication using Java 25.0.2 with PID 149872 (C:\JAVAworkSpace\web\target\classes started by anli in C:\JAVAworkSpace\web)
+13:54:42.663 [main] INFO  com.web.WebApplication - No active profile set, falling back to 1 default profile: "default"
+13:54:44.303 [main] INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+13:54:44.318 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+13:54:44.320 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+13:54:44.320 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.18]
+13:54:44.382 [main] INFO  o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 1645 ms
+13:54:46.537 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+13:54:46.640 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+13:54:46.666 [main] INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+13:54:46.678 [main] INFO  com.web.WebApplication - Started WebApplication in 4.304 seconds (process running for 4.927)
+13:54:48.575 [RMI TCP Connection(2)-127.0.0.1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+13:54:48.575 [RMI TCP Connection(2)-127.0.0.1] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+13:54:48.578 [RMI TCP Connection(2)-127.0.0.1] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 0 ms
+13:55:31.204 [http-nio-8080-exec-2] WARN  o.s.w.s.m.s.DefaultHandlerExceptionResolver - Resolved [org.springframework.http.converter.HttpMessageNotReadableException: JSON parse error: Cannot deserialize value of type `java.time.LocalDateTime` from String "2026-05-08 14:13:59": Failed to deserialize `java.time.LocalDateTime` (with format 'ParseCaseSensitive(false)(Value(Year,4,10,EXCEEDS_PAD)'-'Value(MonthOfYear,2)'-'Value(DayOfMonth,2))'T'(Value(HourOfDay,2)':'Value(MinuteOfHour,2)[':'Value(SecondOfMinute,2)[Fraction(NanoOfSecond,0,9,DecimalPoint)]])'): (java.time.format.DateTimeParseException) Text '2026-05-08 14:13:59' could not be parsed at index 10]
+13:57:19.368 [http-nio-8080-exec-4] WARN  o.s.w.s.m.s.DefaultHandlerExceptionResolver - Resolved [org.springframework.http.converter.HttpMessageNotReadableException: JSON parse error: Cannot deserialize value of type `java.time.LocalDateTime` from String "2026-05-08 14:13:59": Failed to deserialize `java.time.LocalDateTime` (with format 'ParseCaseSensitive(false)(Value(Year,4,10,EXCEEDS_PAD)'-'Value(MonthOfYear,2)'-'Value(DayOfMonth,2))'T'(Value(HourOfDay,2)':'Value(MinuteOfHour,2)[':'Value(SecondOfMinute,2)[Fraction(NanoOfSecond,0,9,DecimalPoint)]])'): (java.time.format.DateTimeParseException) Text '2026-05-08 14:13:59' could not be parsed at index 10]
+14:02:22.901 [main] INFO  com.web.WebApplication - Starting WebApplication using Java 25.0.2 with PID 168944 (C:\JAVAworkSpace\web\target\classes started by anli in C:\JAVAworkSpace\web)
+14:02:22.904 [main] INFO  com.web.WebApplication - No active profile set, falling back to 1 default profile: "default"
+14:02:23.908 [main] INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+14:02:23.918 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+14:02:23.919 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+14:02:23.919 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.18]
+14:02:23.954 [main] INFO  o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 1007 ms
+14:02:24.925 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+14:02:24.972 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+14:02:24.985 [main] INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+14:02:24.993 [main] INFO  com.web.WebApplication - Started WebApplication in 2.361 seconds (process running for 2.863)
+14:02:25.828 [RMI TCP Connection(2)-127.0.0.1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+14:02:25.828 [RMI TCP Connection(2)-127.0.0.1] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+14:02:25.829 [RMI TCP Connection(2)-127.0.0.1] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+14:02:29.869 [http-nio-8080-exec-2] WARN  o.s.w.s.m.s.DefaultHandlerExceptionResolver - Resolved [org.springframework.http.converter.HttpMessageNotReadableException: JSON parse error: Numeric value (3483819756) out of range of `int` (-2147483648 - 2147483647)]
+14:03:11.226 [http-nio-8080-exec-4] INFO  com.web.controller.EmpController - 修改员工信息,Emp(id=33, username=康浩晨, password=El3FMarZQ2k16Qq, name=智超, gender=36, phone=null, job=58, salary=48, image=https://loremflickr.com/400/400?lock=6204355350995046, entryDate=2025-12-29, deptId=36, createTime=2026-05-08T14:13:59, updateTime=2026-05-08T14:13:11, deptName=null, exprList=[EmpExpr(id=3483, empId=178927, begin=1995-10-30, end=1991-04-25, company=nulla, job=Lorem), EmpExpr(id=22270, empId=528308290, begin=2006-01-22, end=2022-12-24, company=labore velit est, job=Excepteur incididunt)])
+14:03:11.234 [http-nio-8080-exec-4] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+14:03:11.624 [http-nio-8080-exec-4] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@715aca52
+14:03:11.627 [http-nio-8080-exec-4] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+14:05:02.866 [http-nio-8080-exec-7] INFO  com.web.controller.EmpController - 修改员工信息,Emp(id=3, username=康浩晨, password=El3FMarZQ2k16Qq, name=智超, gender=36, phone=null, job=58, salary=48, image=https://loremflickr.com/400/400?lock=6204355350995046, entryDate=2025-12-29, deptId=36, createTime=2026-05-08T14:13:59, updateTime=2026-05-08T14:13:11, deptName=null, exprList=[EmpExpr(id=3483, empId=178927, begin=1995-10-30, end=1991-04-25, company=nulla, job=Lorem), EmpExpr(id=22270, empId=528308290, begin=2006-01-22, end=2022-12-24, company=labore velit est, job=Excepteur incididunt)])
+14:05:03.091 [http-nio-8080-exec-7] ERROR o.a.c.c.C.[.[.[.[dispatcherServlet] - Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Request processing failed: org.springframework.dao.DataIntegrityViolationException: 
+### Error updating database.  Cause: java.sql.SQLIntegrityConstraintViolationException: Column 'phone' cannot be null
+### The error may exist in com/web/mapper/EmpMapper.xml
+### The error may involve defaultParameterMap
+### The error occurred while setting parameters
+### SQL: update emp set username=?, password=?, name=?, gender=?, phone=?, job=?, salary=?, image=?, entry_date=?, dept_id=?, update_time=? where id=?
+### Cause: java.sql.SQLIntegrityConstraintViolationException: Column 'phone' cannot be null
+; Column 'phone' cannot be null] with root cause
+java.sql.SQLIntegrityConstraintViolationException: Column 'phone' cannot be null
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:109)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:114)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:988)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.execute(ClientPreparedStatement.java:383)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.execute(ProxyPreparedStatement.java:44)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.execute(HikariProxyPreparedStatement.java)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.apache.ibatis.logging.jdbc.PreparedStatementLogger.invoke(PreparedStatementLogger.java:58)
+	at jdk.proxy3/jdk.proxy3.$Proxy113.execute(Unknown Source)
+	at org.apache.ibatis.executor.statement.PreparedStatementHandler.update(PreparedStatementHandler.java:48)
+	at org.apache.ibatis.executor.statement.RoutingStatementHandler.update(RoutingStatementHandler.java:75)
+	at org.apache.ibatis.executor.SimpleExecutor.doUpdate(SimpleExecutor.java:50)
+	at org.apache.ibatis.executor.BaseExecutor.update(BaseExecutor.java:117)
+	at org.apache.ibatis.executor.CachingExecutor.update(CachingExecutor.java:76)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.apache.ibatis.plugin.Plugin.invoke(Plugin.java:61)
+	at jdk.proxy2/jdk.proxy2.$Proxy111.update(Unknown Source)
+	at org.apache.ibatis.session.defaults.DefaultSqlSession.update(DefaultSqlSession.java:197)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.mybatis.spring.SqlSessionTemplate$SqlSessionInterceptor.invoke(SqlSessionTemplate.java:348)
+	at jdk.proxy2/jdk.proxy2.$Proxy82.update(Unknown Source)
+	at org.mybatis.spring.SqlSessionTemplate.update(SqlSessionTemplate.java:249)
+	at org.apache.ibatis.binding.MapperMethod.execute(MapperMethod.java:67)
+	at org.apache.ibatis.binding.MapperProxy$PlainMethodInvoker.invoke(MapperProxy.java:141)
+	at org.apache.ibatis.binding.MapperProxy.invoke(MapperProxy.java:86)
+	at jdk.proxy2/jdk.proxy2.$Proxy90.updateById(Unknown Source)
+	at com.web.service.Impl.EmpServiceImpl.update(EmpServiceImpl.java:78)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:359)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.invokeJoinpoint(ReflectiveMethodInvocation.java:190)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:158)
+	at org.springframework.transaction.interceptor.TransactionInterceptor$1.proceedWithInvocation(TransactionInterceptor.java:133)
+	at org.springframework.transaction.interceptor.TransactionAspectSupport.invokeWithinTransaction(TransactionAspectSupport.java:371)
+	at org.springframework.transaction.interceptor.TransactionInterceptor.invoke(TransactionInterceptor.java:130)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:179)
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:719)
+	at com.web.service.Impl.EmpServiceImpl$$SpringCGLIB$$0.update(<generated>)
+	at com.web.controller.EmpController.put(EmpController.java:70)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:252)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:184)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:934)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:853)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:86)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1000)
+	at org.springframework.web.servlet.FrameworkServlet.doPut(FrameworkServlet.java:914)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:650)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:874)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:128)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.ServerHttpObservationFilter.doFilterInternal(ServerHttpObservationFilter.java:110)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:492)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1779)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+14:06:22.803 [http-nio-8080-exec-9] WARN  o.s.w.s.m.s.DefaultHandlerExceptionResolver - Resolved [org.springframework.http.converter.HttpMessageNotReadableException: JSON parse error: Unexpected character ('"' (code 34)): was expecting comma to separate Object entries]
+14:06:40.239 [http-nio-8080-exec-1] INFO  com.web.controller.EmpController - 修改员工信息,Emp(id=3, username=康浩晨, password=El3FMarZQ2k16Qq, name=智超, gender=36, phone=123123, job=58, salary=48, image=https://loremflickr.com/400/400?lock=6204355350995046, entryDate=2025-12-29, deptId=36, createTime=2026-05-08T14:13:59, updateTime=2026-05-08T14:13:11, deptName=null, exprList=[EmpExpr(id=3483, empId=178927, begin=1995-10-30, end=1991-04-25, company=nulla, job=Lorem), EmpExpr(id=22270, empId=528308290, begin=2006-01-22, end=2022-12-24, company=labore velit est, job=Excepteur incididunt)])
+14:07:36.278 [http-nio-8080-exec-2] INFO  com.web.controller.EmpController - 根据id获取员工信息,3
+14:07:43.483 [http-nio-8080-exec-4] INFO  com.web.controller.EmpController - 根据id获取员工信息,3
+14:07:46.799 [http-nio-8080-exec-5] INFO  com.web.controller.EmpController - 根据id获取员工信息,4
+14:07:48.939 [http-nio-8080-exec-7] INFO  com.web.controller.DeptController - 获取所有部门
+14:07:48.945 [http-nio-8080-exec-6] INFO  com.web.controller.EmpController - 根据一页10条数据获取员工信息
+14:07:50.746 [http-nio-8080-exec-8] INFO  com.web.controller.EmpController - 根据id获取员工信息,4
+14:07:56.903 [http-nio-8080-exec-9] INFO  com.web.controller.EmpController - 根据id获取员工信息,3
+14:08:17.630 [http-nio-8080-exec-10] INFO  com.web.controller.EmpController - 修改员工信息,Emp(id=3, username=康浩晨, password=El3FMarZQ2k16Qq, name=智超, gender=36, phone=19821234356, job=58, salary=48, image=https://loremflickr.com/400/400?lock=6204355350995046, entryDate=2025-12-29, deptId=36, createTime=2023-10-20T16:35:33, updateTime=2026-03-25T14:06:40, deptName=null, exprList=[EmpExpr(id=10, empId=3, begin=2006-01-22, end=2022-12-24, company=labore velit est, job=Excepteur incididunt)])
+14:08:17.661 [http-nio-8080-exec-1] INFO  com.web.controller.EmpController - 根据一页10条数据获取员工信息
+14:08:18.943 [http-nio-8080-exec-2] INFO  com.web.controller.EmpController - 根据id获取员工信息,3
+14:08:29.983 [http-nio-8080-exec-4] INFO  com.web.controller.DeptController - 获取所有部门
+14:08:29.985 [http-nio-8080-exec-3] INFO  com.web.controller.EmpController - 根据一页10条数据获取员工信息
+19:44:06.362 [main] INFO  com.web.WebApplication - Starting WebApplication using Java 25.0.2 with PID 122016 (C:\JAVAworkSpace\web\target\classes started by anli in C:\JAVAworkSpace\web)
+19:44:06.365 [main] INFO  com.web.WebApplication - No active profile set, falling back to 1 default profile: "default"
+19:44:07.376 [main] INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+19:44:07.385 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+19:44:07.387 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+19:44:07.387 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.18]
+19:44:07.440 [main] INFO  o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 1020 ms
+19:44:08.353 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+19:44:08.400 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+19:44:08.415 [main] INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+19:44:08.423 [main] INFO  com.web.WebApplication - Started WebApplication in 2.383 seconds (process running for 2.886)
+19:44:09.378 [RMI TCP Connection(2)-127.0.0.1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+19:44:09.382 [RMI TCP Connection(2)-127.0.0.1] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+19:44:09.384 [RMI TCP Connection(2)-127.0.0.1] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 2 ms
+19:44:14.466 [http-nio-8080-exec-1] INFO  com.web.controller.DeptController - 获取所有部门
+19:44:14.478 [http-nio-8080-exec-2] INFO  com.web.controller.EmpController - 根据一页10条数据获取员工信息
+19:44:14.481 [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+19:44:14.750 [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@49d40ea8
+19:44:14.753 [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+19:44:18.135 [http-nio-8080-exec-7] INFO  com.web.controller.EmpController - 根据id获取员工信息,3
+19:44:20.142 [http-nio-8080-exec-4] INFO  com.web.controller.EmpController - 修改员工信息,Emp(id=3, username=康浩晨, password=El3FMarZQ2k16Qq, name=智超, gender=36, phone=19821234356, job=58, salary=48, image=https://loremflickr.com/400/400?lock=6204355350995046, entryDate=2025-12-29, deptId=36, createTime=2023-10-20T16:35:33, updateTime=2026-03-25T14:08:18, deptName=null, exprList=[EmpExpr(id=11, empId=3, begin=2006-01-22, end=2022-12-24, company=labore velit est, job=Excepteur incididunt)])
+19:44:20.196 [http-nio-8080-exec-5] INFO  com.web.controller.EmpController - 根据一页10条数据获取员工信息
+19:45:23.876 [http-nio-8080-exec-6] INFO  com.web.controller.EmpController - 根据id获取员工信息,4
+19:45:27.092 [http-nio-8080-exec-3] INFO  com.web.controller.EmpController - 根据id获取员工信息,3
+19:45:29.003 [http-nio-8080-exec-8] INFO  com.web.controller.EmpController - 修改员工信息,Emp(id=3, username=康浩晨, password=El3FMarZQ2k16Qq, name=智超, gender=36, phone=13309090004, job=58, salary=48, image=https://loremflickr.com/400/400?lock=6204355350995046, entryDate=2025-12-29, deptId=36, createTime=2023-10-20T16:35:33, updateTime=2026-03-25T19:44:20, deptName=null, exprList=[EmpExpr(id=12, empId=3, begin=2006-01-22, end=2022-12-24, company=labore velit est, job=Excepteur incididunt)])
+19:45:29.099 [http-nio-8080-exec-8] ERROR c.w.exception.GlobalExceptionHandler - 发生异常: 
+### Error updating database.  Cause: java.sql.SQLIntegrityConstraintViolationException: Duplicate entry '13309090004' for key 'emp.phone'
+### The error may exist in com/web/mapper/EmpMapper.xml
+### The error may involve defaultParameterMap
+### The error occurred while setting parameters
+### SQL: update emp       SET username=?,                  password=?,                  name=?,                  gender=?,                  phone=?,                  job=?,                  salary=?,                  image=?,                  entry_date=?,                  dept_id=?,                  update_time=?      where id=?
+### Cause: java.sql.SQLIntegrityConstraintViolationException: Duplicate entry '13309090004' for key 'emp.phone'
+; Duplicate entry '13309090004' for key 'emp.phone'
+19:45:52.757 [main] INFO  com.web.WebApplication - Starting WebApplication using Java 25.0.2 with PID 146180 (C:\JAVAworkSpace\web\target\classes started by anli in C:\JAVAworkSpace\web)
+19:45:52.760 [main] INFO  com.web.WebApplication - No active profile set, falling back to 1 default profile: "default"
+19:45:53.743 [main] INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+19:45:53.752 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+19:45:53.754 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+19:45:53.754 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.18]
+19:45:53.792 [main] INFO  o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 994 ms
+19:45:54.676 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+19:45:54.723 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+19:45:54.740 [main] INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+19:45:54.746 [main] INFO  com.web.WebApplication - Started WebApplication in 2.261 seconds (process running for 2.755)
+19:45:55.732 [RMI TCP Connection(2)-127.0.0.1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+19:45:55.733 [RMI TCP Connection(2)-127.0.0.1] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+19:45:55.735 [RMI TCP Connection(2)-127.0.0.1] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 2 ms
+19:45:58.030 [http-nio-8080-exec-1] INFO  com.web.controller.EmpController - 根据id获取员工信息,3
+19:45:58.044 [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+19:45:58.293 [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@2d226cfa
+19:45:58.296 [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+19:46:00.730 [http-nio-8080-exec-2] INFO  com.web.controller.EmpController - 修改员工信息,Emp(id=3, username=康浩晨, password=El3FMarZQ2k16Qq, name=智超, gender=36, phone=13309090004, job=58, salary=48, image=https://loremflickr.com/400/400?lock=6204355350995046, entryDate=2025-12-29, deptId=36, createTime=2023-10-20T16:35:33, updateTime=2026-03-25T19:44:20, deptName=null, exprList=[EmpExpr(id=12, empId=3, begin=2006-01-22, end=2022-12-24, company=labore velit est, job=Excepteur incididunt)])
+19:46:00.870 [http-nio-8080-exec-2] ERROR c.w.exception.GlobalExceptionHandler - 发生异常: 
+### Error updating database.  Cause: java.sql.SQLIntegrityConstraintViolationException: Duplicate entry '13309090004' for key 'emp.phone'
+### The error may exist in com/web/mapper/EmpMapper.xml
+### The error may involve defaultParameterMap
+### The error occurred while setting parameters
+### SQL: update emp       SET username=?,                  password=?,                  name=?,                  gender=?,                  phone=?,                  job=?,                  salary=?,                  image=?,                  entry_date=?,                  dept_id=?,                  update_time=?      where id=?
+### Cause: java.sql.SQLIntegrityConstraintViolationException: Duplicate entry '13309090004' for key 'emp.phone'
+; Duplicate entry '13309090004' for key 'emp.phone'
+19:59:09.489 [main] INFO  com.web.WebApplication - Starting WebApplication using Java 25.0.2 with PID 149228 (C:\JAVAworkSpace\web\target\classes started by anli in C:\JAVAworkSpace\web)
+19:59:09.492 [main] INFO  com.web.WebApplication - No active profile set, falling back to 1 default profile: "default"
+20:05:55.270 [main] INFO  com.web.WebApplication - Starting WebApplication using Java 25.0.2 with PID 147588 (C:\JAVAworkSpace\web\target\classes started by anli in C:\JAVAworkSpace\web)
+20:05:55.273 [main] INFO  com.web.WebApplication - No active profile set, falling back to 1 default profile: "default"
+20:05:56.544 [main] INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+20:05:56.554 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+20:05:56.558 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+20:05:56.558 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.18]
+20:05:56.610 [main] INFO  o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 1286 ms
+20:05:58.290 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+20:05:58.437 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+20:05:58.470 [main] INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+20:05:58.495 [main] INFO  com.web.WebApplication - Started WebApplication in 3.516 seconds (process running for 4.076)
+20:06:01.244 [RMI TCP Connection(3)-127.0.0.1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+20:06:01.245 [RMI TCP Connection(3)-127.0.0.1] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+20:06:01.247 [RMI TCP Connection(3)-127.0.0.1] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 2 ms
+20:06:02.284 [http-nio-8080-exec-1] INFO  com.web.controller.EmpController - 根据id获取员工信息,4
+20:06:02.300 [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+20:06:02.545 [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@7e7d4721
+20:06:02.548 [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+20:06:05.431 [http-nio-8080-exec-2] INFO  com.web.controller.EmpController - 根据id获取员工信息,3
+20:06:07.464 [http-nio-8080-exec-3] INFO  com.web.controller.EmpController - 修改员工信息,Emp(id=3, username=康浩晨, password=El3FMarZQ2k16Qq, name=智超, gender=36, phone=13309090004, job=58, salary=48, image=https://loremflickr.com/400/400?lock=6204355350995046, entryDate=2025-12-29, deptId=36, createTime=2023-10-20T16:35:33, updateTime=2026-03-25T19:44:20, deptName=null, exprList=[EmpExpr(id=12, empId=3, begin=2006-01-22, end=2022-12-24, company=labore velit est, job=Excepteur incididunt)])
+20:06:07.580 [http-nio-8080-exec-3] ERROR c.w.exception.GlobalExceptionHandler - 唯一约束冲突: 
+### Error updating database.  Cause: java.sql.SQLIntegrityConstraintViolationException: Duplicate entry '13309090004' for key 'emp.phone'
+### The error may exist in com/web/mapper/EmpMapper.xml
+### The error may involve defaultParameterMap
+### The error occurred while setting parameters
+### SQL: update emp       SET username=?,                  password=?,                  name=?,                  gender=?,                  phone=?,                  job=?,                  salary=?,                  image=?,                  entry_date=?,                  dept_id=?,                  update_time=?      where id=?
+### Cause: java.sql.SQLIntegrityConstraintViolationException: Duplicate entry '13309090004' for key 'emp.phone'
+; Duplicate entry '13309090004' for key 'emp.phone'
+20:08:00.369 [http-nio-8080-exec-4] INFO  com.web.controller.EmpController - 根据id获取员工信息,3
+20:08:04.219 [http-nio-8080-exec-7] INFO  com.web.controller.EmpController - 修改员工信息,Emp(id=3, username=吴用, password=El3FMarZQ2k16Qq, name=智超, gender=36, phone=19821234356, job=58, salary=48, image=https://loremflickr.com/400/400?lock=6204355350995046, entryDate=2025-12-29, deptId=36, createTime=2023-10-20T16:35:33, updateTime=2026-03-25T19:44:20, deptName=null, exprList=[EmpExpr(id=12, empId=3, begin=2006-01-22, end=2022-12-24, company=labore velit est, job=Excepteur incididunt)])
+20:08:04.272 [http-nio-8080-exec-6] INFO  com.web.controller.EmpController - 根据一页10条数据获取员工信息
+20:08:07.402 [http-nio-8080-exec-5] INFO  com.web.controller.EmpController - 根据id获取员工信息,3
+20:08:12.981 [http-nio-8080-exec-8] INFO  com.web.controller.EmpController - 修改员工信息,Emp(id=3, username=吴用, password=El3FMarZQ2k16Qq, name=吴用, gender=36, phone=19821234356, job=58, salary=48, image=https://loremflickr.com/400/400?lock=6204355350995046, entryDate=2025-12-29, deptId=36, createTime=2023-10-20T16:35:33, updateTime=2026-03-25T20:08:04, deptName=null, exprList=[EmpExpr(id=13, empId=3, begin=2006-01-22, end=2022-12-24, company=labore velit est, job=Excepteur incididunt)])
+20:08:13.006 [http-nio-8080-exec-9] INFO  com.web.controller.EmpController - 根据一页10条数据获取员工信息
+20:08:16.757 [http-nio-8080-exec-10] INFO  com.web.controller.EmpController - 根据id获取员工信息,4
+20:08:21.121 [http-nio-8080-exec-1] INFO  com.web.controller.EmpController - 根据id获取员工信息,4
+20:08:23.710 [http-nio-8080-exec-2] INFO  com.web.controller.EmpController - 根据id获取员工信息,3
+20:08:26.038 [http-nio-8080-exec-3] INFO  com.web.controller.EmpController - 修改员工信息,Emp(id=3, username=吴用, password=El3FMarZQ2k16Qq, name=吴用, gender=36, phone=13309090004, job=58, salary=48, image=https://loremflickr.com/400/400?lock=6204355350995046, entryDate=2025-12-29, deptId=36, createTime=2023-10-20T16:35:33, updateTime=2026-03-25T20:08:13, deptName=null, exprList=[EmpExpr(id=14, empId=3, begin=2006-01-22, end=2022-12-24, company=labore velit est, job=Excepteur incididunt)])
+20:08:26.046 [http-nio-8080-exec-3] ERROR c.w.exception.GlobalExceptionHandler - 唯一约束冲突: 
+### Error updating database.  Cause: java.sql.SQLIntegrityConstraintViolationException: Duplicate entry '13309090004' for key 'emp.phone'
+### The error may exist in com/web/mapper/EmpMapper.xml
+### The error may involve defaultParameterMap
+### The error occurred while setting parameters
+### SQL: update emp       SET username=?,                  password=?,                  name=?,                  gender=?,                  phone=?,                  job=?,                  salary=?,                  image=?,                  entry_date=?,                  dept_id=?,                  update_time=?      where id=?
+### Cause: java.sql.SQLIntegrityConstraintViolationException: Duplicate entry '13309090004' for key 'emp.phone'
+; Duplicate entry '13309090004' for key 'emp.phone'
+20:08:30.389 [http-nio-8080-exec-4] INFO  com.web.controller.EmpController - 根据id删除员工信息,[4]
+20:08:30.414 [http-nio-8080-exec-7] INFO  com.web.controller.EmpController - 根据一页10条数据获取员工信息

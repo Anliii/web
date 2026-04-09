@@ -1,0 +1,68 @@
+15:57:57.910 [main] INFO  com.web.WebApplication - Starting WebApplication using Java 25.0.2 with PID 203036 (C:\JAVAworkSpace\web\target\classes started by anli in C:\JAVAworkSpace\web)
+15:57:57.921 [main] INFO  com.web.WebApplication - No active profile set, falling back to 1 default profile: "default"
+15:57:59.949 [main] INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+15:57:59.967 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+15:57:59.969 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+15:57:59.970 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.18]
+15:58:00.127 [main] INFO  o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 2106 ms
+15:58:02.304 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+15:58:02.396 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+15:58:02.426 [main] INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+15:58:02.434 [main] INFO  com.web.WebApplication - Started WebApplication in 4.996 seconds (process running for 5.853)
+15:58:03.618 [RMI TCP Connection(2)-127.0.0.1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+15:58:03.621 [RMI TCP Connection(2)-127.0.0.1] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+15:58:03.626 [RMI TCP Connection(2)-127.0.0.1] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 3 ms
+15:58:38.782 [http-nio-8080-exec-3] INFO  com.web.controller.ReportControler - countEmpJob
+15:58:38.813 [http-nio-8080-exec-3] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+15:58:39.342 [http-nio-8080-exec-3] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@33bfb2ea
+15:58:39.350 [http-nio-8080-exec-3] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+15:58:53.006 [http-nio-8080-exec-4] INFO  com.web.controller.ReportControler - countEmpJob
+15:58:53.010 [http-nio-8080-exec-2] ERROR c.w.exception.GlobalExceptionHandler - 发生异常: No static resource report/empGenderData for request '/report/empGenderData'.
+16:13:08.577 [main] INFO  com.web.WebApplication - Starting WebApplication using Java 25.0.2 with PID 202540 (C:\JAVAworkSpace\web\target\classes started by anli in C:\JAVAworkSpace\web)
+16:13:08.583 [main] INFO  com.web.WebApplication - No active profile set, falling back to 1 default profile: "default"
+16:13:09.761 [main] INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+16:13:09.774 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+16:13:09.775 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+16:13:09.775 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.18]
+16:13:09.812 [main] INFO  o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 1120 ms
+16:13:10.771 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+16:13:10.830 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+16:13:10.847 [main] INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+16:13:10.852 [main] INFO  com.web.WebApplication - Started WebApplication in 2.563 seconds (process running for 3.074)
+16:13:11.573 [RMI TCP Connection(2)-127.0.0.1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+16:13:11.573 [RMI TCP Connection(2)-127.0.0.1] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+16:13:11.575 [RMI TCP Connection(2)-127.0.0.1] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 2 ms
+16:13:13.835 [http-nio-8080-exec-1] INFO  com.web.controller.ReportControler - countEmpGender
+16:13:13.863 [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+16:13:14.198 [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@51b72388
+16:13:14.202 [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+16:17:57.428 [http-nio-8080-exec-3] INFO  com.web.controller.ReportControler - countEmpJob
+16:18:24.936 [http-nio-8080-exec-7] INFO  com.web.controller.ReportControler - countEmpGender
+16:18:24.936 [http-nio-8080-exec-6] INFO  com.web.controller.ReportControler - countEmpJob
+16:19:47.992 [http-nio-8080-exec-10] ERROR c.w.exception.GlobalExceptionHandler - 发生异常: No static resource report/studentDegreeData for request '/report/studentDegreeData'.
+16:19:47.992 [http-nio-8080-exec-9] ERROR c.w.exception.GlobalExceptionHandler - 发生异常: No static resource report/studentCountData for request '/report/studentCountData'.
+16:19:50.070 [http-nio-8080-exec-2] ERROR c.w.exception.GlobalExceptionHandler - 发生异常: No static resource log/page for request '/log/page'.
+16:19:50.555 [http-nio-8080-exec-1] ERROR c.w.exception.GlobalExceptionHandler - 发生异常: No static resource report/studentCountData for request '/report/studentCountData'.
+16:19:50.555 [http-nio-8080-exec-5] ERROR c.w.exception.GlobalExceptionHandler - 发生异常: No static resource report/studentDegreeData for request '/report/studentDegreeData'.
+16:19:50.890 [http-nio-8080-exec-3] INFO  com.web.controller.ReportControler - countEmpGender
+16:19:50.890 [http-nio-8080-exec-4] INFO  com.web.controller.ReportControler - countEmpJob
+16:19:51.807 [http-nio-8080-exec-6] ERROR c.w.exception.GlobalExceptionHandler - 发生异常: No static resource report/studentDegreeData for request '/report/studentDegreeData'.
+16:19:51.807 [http-nio-8080-exec-7] ERROR c.w.exception.GlobalExceptionHandler - 发生异常: No static resource report/studentCountData for request '/report/studentCountData'.
+16:19:52.696 [http-nio-8080-exec-8] ERROR c.w.exception.GlobalExceptionHandler - 发生异常: No static resource log/page for request '/log/page'.
+16:19:55.823 [http-nio-8080-exec-10] INFO  com.web.controller.ReportControler - countEmpJob
+16:19:55.823 [http-nio-8080-exec-9] INFO  com.web.controller.ReportControler - countEmpGender
+16:19:56.304 [http-nio-8080-exec-1] ERROR c.w.exception.GlobalExceptionHandler - 发生异常: No static resource report/studentDegreeData for request '/report/studentDegreeData'.
+16:19:56.304 [http-nio-8080-exec-2] ERROR c.w.exception.GlobalExceptionHandler - 发生异常: No static resource report/studentCountData for request '/report/studentCountData'.
+16:19:56.783 [http-nio-8080-exec-5] ERROR c.w.exception.GlobalExceptionHandler - 发生异常: No static resource log/page for request '/log/page'.
+16:19:57.792 [http-nio-8080-exec-4] INFO  com.web.controller.ReportControler - countEmpGender
+16:19:57.792 [http-nio-8080-exec-3] INFO  com.web.controller.ReportControler - countEmpJob
+16:19:58.108 [http-nio-8080-exec-7] ERROR c.w.exception.GlobalExceptionHandler - 发生异常: No static resource report/studentCountData for request '/report/studentCountData'.
+16:19:58.109 [http-nio-8080-exec-6] ERROR c.w.exception.GlobalExceptionHandler - 发生异常: No static resource report/studentDegreeData for request '/report/studentDegreeData'.
+16:20:36.167 [http-nio-8080-exec-8] ERROR c.w.exception.GlobalExceptionHandler - 发生异常: No static resource log/page for request '/log/page'.
+16:20:36.916 [http-nio-8080-exec-10] ERROR c.w.exception.GlobalExceptionHandler - 发生异常: No static resource report/studentCountData for request '/report/studentCountData'.
+16:20:36.916 [http-nio-8080-exec-9] ERROR c.w.exception.GlobalExceptionHandler - 发生异常: No static resource report/studentDegreeData for request '/report/studentDegreeData'.
+16:20:47.931 [http-nio-8080-exec-1] ERROR c.w.exception.GlobalExceptionHandler - 发生异常: No static resource report/studentCountData for request '/report/studentCountData'.
+16:20:47.931 [http-nio-8080-exec-2] ERROR c.w.exception.GlobalExceptionHandler - 发生异常: No static resource report/studentDegreeData for request '/report/studentDegreeData'.
+16:27:35.270 [http-nio-8080-exec-5] ERROR c.w.exception.GlobalExceptionHandler - 发生异常: No static resource log/page for request '/log/page'.
+16:27:35.727 [http-nio-8080-exec-3] ERROR c.w.exception.GlobalExceptionHandler - 发生异常: No static resource report/studentDegreeData for request '/report/studentDegreeData'.
+16:27:35.727 [http-nio-8080-exec-4] ERROR c.w.exception.GlobalExceptionHandler - 发生异常: No static resource report/studentCountData for request '/report/studentCountData'.

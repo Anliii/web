@@ -1,0 +1,54 @@
+22:39:18.855 [main] INFO  com.web.WebApplication - Starting WebApplication using Java 25.0.2 with PID 343384 (C:\JAVAworkSpace\web\target\classes started by anli in C:\JAVAworkSpace\web)
+22:39:18.860 [main] INFO  com.web.WebApplication - No active profile set, falling back to 1 default profile: "default"
+22:39:19.906 [main] INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+22:39:19.917 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+22:39:19.918 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+22:39:19.918 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.18]
+22:39:19.966 [main] INFO  o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 1070 ms
+22:39:20.695 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+22:39:20.746 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+22:39:20.778 [main] INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+22:39:20.786 [main] INFO  com.web.WebApplication - Started WebApplication in 2.193 seconds (process running for 2.629)
+22:39:27.955 [http-nio-8080-exec-1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+22:39:27.955 [http-nio-8080-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+22:39:27.958 [http-nio-8080-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+22:39:28.065 [http-nio-8080-exec-1] ERROR c.w.exception.GlobalExceptionHandler - 发生异常: Validation failed for argument [0] in public com.web.pojo.Result com.web.controller.ClazzControler.list(com.web.pojo.ClazzQueryParam) with 2 errors: [Field error in object 'clazzQueryParam' on field 'begin': rejected value [2020-01-01]; codes [typeMismatch.clazzQueryParam.begin,typeMismatch.begin,typeMismatch.java.time.LocalDateTime,typeMismatch]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [clazzQueryParam.begin,begin]; arguments []; default message [begin]]; default message [Failed to convert property value of type 'java.lang.String' to required type 'java.time.LocalDateTime' for property 'begin'; Failed to convert from type [java.lang.String] to type [@org.springframework.format.annotation.DateTimeFormat java.time.LocalDateTime] for value [2020-01-01]]] [Field error in object 'clazzQueryParam' on field 'end': rejected value [2023-01-01]; codes [typeMismatch.clazzQueryParam.end,typeMismatch.end,typeMismatch.java.time.LocalDateTime,typeMismatch]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [clazzQueryParam.end,end]; arguments []; default message [end]]; default message [Failed to convert property value of type 'java.lang.String' to required type 'java.time.LocalDateTime' for property 'end'; Failed to convert from type [java.lang.String] to type [@org.springframework.format.annotation.DateTimeFormat java.time.LocalDateTime] for value [2023-01-01]]] 
+22:42:34.263 [main] INFO  com.web.WebApplication - Starting WebApplication using Java 25.0.2 with PID 399212 (C:\JAVAworkSpace\web\target\classes started by anli in C:\JAVAworkSpace\web)
+22:42:34.265 [main] INFO  com.web.WebApplication - No active profile set, falling back to 1 default profile: "default"
+22:42:35.245 [main] INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+22:42:35.252 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+22:42:35.254 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+22:42:35.255 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.18]
+22:42:35.299 [main] INFO  o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 999 ms
+22:42:36.044 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+22:42:36.098 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+22:42:36.124 [main] INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+22:42:36.132 [main] INFO  com.web.WebApplication - Started WebApplication in 2.125 seconds (process running for 2.505)
+22:42:41.186 [http-nio-8080-exec-2] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+22:42:41.188 [http-nio-8080-exec-2] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+22:42:41.194 [http-nio-8080-exec-2] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 3 ms
+22:42:41.320 [http-nio-8080-exec-2] INFO  com.web.controller.ClazzControler - list10条信息
+22:42:41.445 [http-nio-8080-exec-2] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+22:42:41.757 [http-nio-8080-exec-2] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@3b684127
+22:42:41.763 [http-nio-8080-exec-2] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+22:43:42.442 [http-nio-8080-exec-6] INFO  com.web.controller.ClazzControler - list10条信息
+22:43:49.959 [http-nio-8080-exec-8] INFO  com.web.controller.ClazzControler - list10条信息
+22:43:49.992 [http-nio-8080-exec-8] ERROR c.w.exception.GlobalExceptionHandler - 发生异常: Could not write JSON: Unknown pattern letter: T
+22:45:43.608 [main] INFO  com.web.WebApplication - Starting WebApplication using Java 25.0.2 with PID 409252 (C:\JAVAworkSpace\web\target\classes started by anli in C:\JAVAworkSpace\web)
+22:45:43.611 [main] INFO  com.web.WebApplication - No active profile set, falling back to 1 default profile: "default"
+22:45:44.487 [main] INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+22:45:44.495 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+22:45:44.497 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+22:45:44.497 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.18]
+22:45:44.553 [main] INFO  o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 909 ms
+22:45:45.276 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+22:45:45.332 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+22:45:45.359 [main] INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+22:45:45.366 [main] INFO  com.web.WebApplication - Started WebApplication in 2.004 seconds (process running for 2.377)
+22:45:48.816 [http-nio-8080-exec-1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+22:45:48.818 [http-nio-8080-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+22:45:48.819 [http-nio-8080-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+22:45:48.928 [http-nio-8080-exec-1] INFO  com.web.controller.ClazzControler - list10条信息
+22:45:49.030 [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+22:45:49.291 [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@140b915c
+22:45:49.294 [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.

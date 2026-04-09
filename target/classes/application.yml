@@ -1,0 +1,24 @@
+spring:
+    application:
+        name: web
+    datasource:
+        driver-class-name: com.mysql.cj.jdbc.Driver
+        url: jdbc:mysql://localhost:3306/web
+        username: root
+        password: 1234
+    servlet:
+        multipart:
+            # 单个文件最大大小
+            max-file-size: 10MB
+            # 一次请求文件最大大小
+            max-request-size: 10MB
+
+mybatis:
+    configuration:
+        map-underscore-to-camel-case: true
+        log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
+aliyun:
+    oss:
+        region: cn-chengdu
+        endpoint: https://oss-cn-chengdu.aliyuncs.com
+        bucket: webunique

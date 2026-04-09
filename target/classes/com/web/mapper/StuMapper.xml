@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper
+  PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+  "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.web.mapper.StuMapper">
+    <select id="list" resultType="com.web.pojo.Stu">
+        select student.* , clazz.name clazzName from student left join clazz on student.clazz_id = clazz.id
+        <where>
+            <if test="name != null and name != ''">
+                and student.name like concat('%', #{name}, '%')
+            </if>
+            <if test="degree != null">
+                and student.degree = #{degree}
+            </if>
+        </where>
+    </select>
+
+    <delete id="deleteBatch" parameterType="java.util.List">
+        delete from student where id in 
+        <foreach collection="idList" item="id" open="(" close=")" separator=",">
+            #{id}
+        </foreach>
+    </delete>
+
+    <insert id="insert" parameterType="com.web.pojo.Stu">
+        insert into student (name, no, gender, phone, id_card, is_college, address, degree, graduation_date, clazz_id, create_time, update_time)
+        values (#{name}, #{no}, #{gender}, #{phone}, #{idCard}, #{isCollege}, #{address}, #{degree}, #{graduationDate}, #{clazzId}, #{createTime}, #{updateTime})
+    </insert>
+
+    <select id="getById" parameterType="java.lang.Integer" resultType="com.web.pojo.Stu">
+        select * from student where id = #{id}
+    </select>
+
+    <update id="update" parameterType="com.web.pojo.Stu">
+        update student set name = #{name}, no = #{no}, gender = #{gender}, phone = #{phone}, id_card = #{idCard}, is_college = #{isCollege}, address = #{address}, degree = #{degree}, graduation_date = #{graduationDate}, violation_count = #{violationCount}, violation_score = #{violationScore}, clazz_id = #{clazzId}, update_time = #{updateTime} where id = #{id}
+    </update>
+
+    <select id="countStudentDegree" resultType="java.util.Map">
+        select (case degree when 1 then '高中' when 2 then '大专' when 3 then '本科' when 4 then '硕士' when 5 then '博士' else '其他' end) name , count(*) value from student group by degree
+    </select>
+
+    <select id="countStudentCount" resultType="java.util.Map">
+        SELECT clazz.name name , count(*) value FROM clazz left join student stu on stu.clazz_id = clazz.id group by clazz.name
+    </select>
+</mapper>
+
+
+

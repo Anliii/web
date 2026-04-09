@@ -1,0 +1,6 @@
+10:09:13.154 [http-nio-8080-exec-4] INFO  com.web.controller.ClazzControler - list10条信息
+10:09:13.162 [http-nio-8080-exec-5] ERROR c.w.exception.GlobalExceptionHandler - 发生异常: Method parameter 'id': Failed to convert value of type 'java.lang.String' to required type 'java.lang.Integer'; For input string: "list"
+10:13:56.701 [http-nio-8080-exec-6] INFO  com.web.controller.ClazzControler - list10条信息
+10:13:56.701 [http-nio-8080-exec-7] ERROR c.w.exception.GlobalExceptionHandler - 发生异常: Method parameter 'id': Failed to convert value of type 'java.lang.String' to required type 'java.lang.Integer'; For input string: "list"
+10:14:17.002 [http-nio-8080-exec-8] INFO  com.web.controller.ClazzControler - list10条信息
+10:14:20.843 [http-nio-8080-exec-9] INFO  com.web.controller.ClazzControler - list10条信息
