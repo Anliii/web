@@ -35,4 +35,6 @@ public interface EmpMapper {
     public List<Map<String, Object>> countEmpJob();
 
     public List<Map<String, Object>> countEmpGender();
+
+    public Emp selectByUsernameAndPassword(Emp emp);
 }

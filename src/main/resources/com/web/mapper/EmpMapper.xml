@@ -108,4 +108,10 @@
   <select id="countEmpGender" resultType="map">
     select (case emp.gender when 1 then '男性' when 2 then '女性' end) name , count(*) value from emp group by emp.gender;
   </select>
+
+  <!-- 根据用户名和密码查询员工信息-->
+  <select id="selectByUsernameAndPassword" resultType="com.web.pojo.Emp">
+    select emp.id, emp.username, emp.name from emp where username = #{username} and password = #{password}
+  </select>
+  
 </mapper>

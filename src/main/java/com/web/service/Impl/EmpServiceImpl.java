@@ -18,6 +18,7 @@ import com.web.mapper.EmpMapper;
 import com.web.pojo.Emp;
 import com.web.pojo.EmpExpr;
 import com.web.pojo.EmpQueryParam;
+import com.web.pojo.LoginInfo;
 import com.web.pojo.PageResult;
 import com.web.service.EmpService;
 
@@ -89,5 +90,15 @@ public class EmpServiceImpl implements EmpService {
             });
             empExprMapper.insert(exprList);
         }
+    }
+
+    @Override
+    public LoginInfo login(Emp emp) {
+        Emp e = empMapper.selectByUsernameAndPassword(emp);
+        //如果不存在员工，返回null
+        if (e != null) {
+            return new LoginInfo(e.getId(), e.getUsername(), e.getName(), "token");
+        }
+        return null;
     }
 }
