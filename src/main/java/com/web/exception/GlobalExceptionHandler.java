@@ -33,4 +33,4 @@ public class GlobalExceptionHandler {
         log.error("发生异常: {}", e.getMessage());
         return Result.error("服务器异常");
     }
-}
+} 

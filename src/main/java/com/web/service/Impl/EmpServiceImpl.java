@@ -4,7 +4,9 @@ package com.web.service.Impl;
 
 import java.time.LocalDateTime;
 import java.util.Arrays;
+import java.util.HashMap;
 import java.util.List;
+import java.util.Map;
 
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
@@ -21,6 +23,7 @@ import com.web.pojo.EmpQueryParam;
 import com.web.pojo.LoginInfo;
 import com.web.pojo.PageResult;
 import com.web.service.EmpService;
+import com.web.utils.JwtUtils;
 
 @Service
 public class EmpServiceImpl implements EmpService {
@@ -97,8 +100,14 @@ public class EmpServiceImpl implements EmpService {
         Emp e = empMapper.selectByUsernameAndPassword(emp);
         //如果不存在员工，返回null
         if (e != null) {
-            return new LoginInfo(e.getId(), e.getUsername(), e.getName(), "token");
+            // 生成JWT令牌
+            Map<String, Object> claims = new HashMap<>();
+            claims.put("id", e.getId());
+            claims.put("username", e.getUsername());
+            String token = JwtUtils.generateToken(claims);
+            // 3. 返回登录成功信息
+            return new LoginInfo(e.getId(), e.getUsername(), e.getName(), token);
         }
         return null;
-    }
+    } 
 }
